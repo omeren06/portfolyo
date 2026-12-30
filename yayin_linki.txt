@@ -1,0 +1,6 @@
+Öğrenci: Ömer Eren Küçüktop
+Öğrenci No: 260501006
+Ders: BTO 125 Web Teknolojileri ve Uygulamaları
+
+GitHub Depo Bağlantısı: https://github.com/omeren06/portfolyo
+Canlı GitHub Pages Bağlantısı: https://omeren06.github.io/portfolyo/

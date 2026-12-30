@@ -1,0 +1,664 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Ömer Eren Küçüktop — Bilgisayar Programcılığı öğrencisi. Arduino tabanlı donanım projeleri, C# otomasyon sistemleri ve web arayüzleri portfolyosu." />
+  <title>Ömer Eren Küçüktop | Donanım &amp; Yazılım Portfolyosu</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Klavye kullanıcıları için doğrudan içeriğe atla bağlantısı -->
+  <a class="skip-link" href="#ana-icerik">İçeriğe geç</a>
+
+  <!-- Üst kaydırma ilerleme çubuğu -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Üst Menü (Header & Navigation) -->
+  <header class="site-header" id="ust">
+    <div class="container header-inner">
+      <a href="#ust" class="brand" aria-label="Ana sayfaya dön">
+        <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
+        <span class="brand-text">Ömer Eren<span class="accent">.</span></span>
+      </a>
+
+      <nav class="site-nav" id="siteNav" aria-label="Ana gezinme">
+        <ul class="nav-list">
+          <li><a href="#hakkimda" class="nav-link">Hakkımda</a></li>
+          <li><a href="#yetenekler" class="nav-link">Yetenekler</a></li>
+          <li><a href="#projeler" class="nav-link">Projeler</a></li>
+          <li><a href="#laboratuvar" class="nav-link">Mini Lab</a></li>
+          <li><a href="#iletisim" class="nav-link">İletişim</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="icon-btn"
+          id="themeToggle"
+          aria-label="Açık veya koyu temaya geç"
+          title="Temayı değiştir"
+        >
+          <span class="theme-icon theme-icon-sun" aria-hidden="true">☀</span>
+          <span class="theme-icon theme-icon-moon" aria-hidden="true">☾</span>
+        </button>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menuToggle"
+          aria-label="Menüyü aç veya kapat"
+          aria-expanded="false"
+          aria-controls="siteNav"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="ana-icerik">
+    <!-- Giriş (Hero) Bölümü -->
+    <section class="hero" aria-labelledby="heroBaslik">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow">
+            <span class="status-dot" aria-hidden="true"></span>
+            Bilgisayar Programcılığı Öğrencisi
+          </p>
+
+          <h1 id="heroBaslik" class="hero-title">
+            Donanımdan yazılıma,<br />
+            <span class="gradient-text">çalışan sistemler</span> üretiyorum.
+          </h1>
+
+          <p class="hero-lead">
+            Merhaba, ben <strong>Ömer Eren Küçüktop</strong>. 18 yaşında, teknolojiye ve yazılıma meraklı bir öğrenciyim.
+            Arduino tabanlı fiziksel projelerden C# masaüstü otomasyonlarına ve web arayüzlerine kadar fikirleri
+            gerçek kullanım senaryolarına dönüştürmeyi seviyorum.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#projeler" class="btn btn-primary">Projelerimi İncele</a>
+            <a href="#iletisim" class="btn btn-ghost">İletişime Geç</a>
+          </div>
+        </div>
+
+        <!-- Özgün özet kartı: Ömer'in gerçek alanlarını ve araçlarını özetler -->
+        <aside class="hero-panel" aria-label="Kısa profil özeti">
+          <div class="panel-topbar">
+            <span class="panel-dot red"></span>
+            <span class="panel-dot yellow"></span>
+            <span class="panel-dot green"></span>
+            <span class="panel-filename">profil.json</span>
+          </div>
+          <pre class="panel-code"><code><span class="tk-punc">{</span>
+  <span class="tk-key">"isim"</span>: <span class="tk-str">"Ömer Eren Küçüktop"</span>,
+  <span class="tk-key">"yas"</span>: <span class="tk-num">18</span>,
+  <span class="tk-key">"program"</span>: <span class="tk-str">"Bilgisayar Programcılığı"</span>,
+  <span class="tk-key">"odak"</span>: [
+    <span class="tk-str">"Arduino &amp; Sensör Sistemleri"</span>,
+    <span class="tk-str">"C# Otomasyon Uygulamaları"</span>,
+    <span class="tk-str">"HTML / CSS / JS Arayüzler"</span>
+  ],
+  <span class="tk-key">"iletisim"</span>: <span class="tk-str">"297eren@gmail.com"</span>
+<span class="tk-punc">}</span></code></pre>
+
+          <div class="hero-stats">
+            <div class="stat-item">
+              <span class="stat-num">4</span>
+              <span class="stat-label">Proje Deneyimi</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-num">2</span>
+              <span class="stat-label">Ana Alan (Donanım &amp; Yazılım)</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Hakkımda Bölümü -->
+    <section class="section" id="hakkimda" aria-labelledby="hakkimdaBaslik">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">01 / Hakkımda</span>
+          <h2 id="hakkimdaBaslik" class="section-title">Kısaca ben ve yaklaşımım</h2>
+        </div>
+
+        <div class="about-grid">
+          <article class="about-text">
+            <p>
+              Teknolojiyle tanıştığım ilk günden beri bir sistemin sadece ekranda görünmesinden çok, arka planda
+              <strong>nasıl çalıştığını</strong> merak ediyorum. Bu merak beni hem fiziksel devrelerin yer aldığı
+              Arduino çalışmalarına hem de günlük işleri kolaylaştıran yazılım otomasyonlarına yönlendirdi.
+            </p>
+            <p>
+              <strong>Akıllı sulama sistemi</strong> ve <strong>Arduino ile müzik aleti</strong> gibi projelerde
+              sensör okuma, koşul mantığı ve donanım kontrolü üzerine deneyim kazandım. Diğer yandan
+              <strong>sinema kiosk sistemi</strong> ve <strong>hastane otomasyon sistemleri</strong> çalışmalarında
+              kullanıcı akışı, ekran düzeni ve veri yönetimi pratiği yaptım.
+            </p>
+            <p>
+              Amacım; temiz, anlaşılır kod yazarak hem donanım hem de yazılım tarafında kendini sürekli geliştiren
+              bir geliştirici olmak.
+            </p>
+          </article>
+
+          <aside class="about-cards" aria-label="Temel bilgiler">
+            <div class="info-card">
+              <h3>Öğrenme Odağı</h3>
+              <p>Semantik web geliştirme, nesne yönelimli C# programlama ve mikrodenetleyici projeleri.</p>
+            </div>
+            <div class="info-card">
+              <h3>Çalışma Şekli</h3>
+              <p>Sorunu parçalara bölme, önce çalışan sade prototip çıkarma ve adım adım geliştirme.</p>
+            </div>
+            <div class="info-card">
+              <h3>Akademik Bilgi</h3>
+              <p>OSTİM Teknik Üniversitesi · Bilgisayar Programcılığı</p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Yetenekler Bölümü -->
+    <section class="section section-alt" id="yetenekler" aria-labelledby="yeteneklerBaslik">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">02 / Yetkinlikler</span>
+          <h2 id="yeteneklerBaslik" class="section-title">Kullandığım diller ve araçlar</h2>
+          <p class="section-subtitle">
+            Projelerimde aktif olarak kullandığım ve geliştirmeye devam ettiğim temel teknolojiler.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card">
+            <div class="skill-head">
+              <span class="skill-badge">Yazılım</span>
+              <span class="skill-mono">C#</span>
+            </div>
+            <h3>C# Uygulama Geliştirme</h3>
+            <p>
+              Sinema kiosk ve hastane otomasyon projelerinde ekran akışları, kullanıcı girişleri ve temel
+              otomasyon mantığı kurma deneyimi.
+            </p>
+            <ul class="tag-list" aria-label="C# konuları">
+              <li>Otomasyon Mantığı</li>
+              <li>Form Akışları</li>
+              <li>Koşul &amp; Döngüler</li>
+            </ul>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-head">
+              <span class="skill-badge">Web</span>
+              <span class="skill-mono">HTML / CSS</span>
+            </div>
+            <h3>Semantik Web &amp; Duyarlı Tasarım</h3>
+            <p>
+              HTML5 etiketleriyle düzenli belge iskeleti kurma ve saf CSS ile mobil, tablet ve masaüstüne
+              uyumlu arayüzler oluşturma.
+            </p>
+            <ul class="tag-list" aria-label="Web konuları">
+              <li>Semantik HTML5</li>
+              <li>Flexbox &amp; Grid</li>
+              <li>Responsive Tasarım</li>
+            </ul>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-head">
+              <span class="skill-badge">Etkileşim</span>
+              <span class="skill-mono">JS</span>
+            </div>
+            <h3>JavaScript</h3>
+            <p>
+              DOM seçimi, olay yönetimi, dinamik filtreleme, modal pencereler ve form doğrulama gibi
+              kullanıcı odaklı tarayıcı etkileşimleri.
+            </p>
+            <ul class="tag-list" aria-label="JavaScript konuları">
+              <li>DOM &amp; Events</li>
+              <li>Form Doğrulama</li>
+              <li>Dinamik Arayüz</li>
+            </ul>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-head">
+              <span class="skill-badge">Donanım</span>
+              <span class="skill-mono">IDE</span>
+            </div>
+            <h3>Arduino IDE</h3>
+            <p>
+              Sensör verisi okuma, eşik değerine göre çıkış tetikleme, ses/frekans üretimi ve temel
+              elektronik bileşenlerle prototipleme.
+            </p>
+            <ul class="tag-list" aria-label="Arduino konuları">
+              <li>Sensör Okuma</li>
+              <li>Buzzer &amp; Frekans</li>
+              <li>Prototipleme</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projeler Bölümü -->
+    <section class="section" id="projeler" aria-labelledby="projelerBaslik">
+      <div class="container">
+        <div class="section-header section-header-row">
+          <div>
+            <span class="section-tag">03 / Projeler</span>
+            <h2 id="projelerBaslik" class="section-title">Görev aldığım çalışmalar</h2>
+            <p class="section-subtitle">
+              Kategoriye göre filtreleyebilir veya detayları görmek için kartlara tıklayabilirsin.
+            </p>
+          </div>
+
+          <!-- JS ile çalışan kategori filtreleri -->
+          <div class="filter-bar" role="group" aria-label="Projeleri kategoriye göre filtrele">
+            <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">
+              Tümü <span class="count-pill" id="countAll">4</span>
+            </button>
+            <button type="button" class="filter-btn" data-filter="donanim" aria-pressed="false">
+              Donanım <span class="count-pill" id="countDonanim">2</span>
+            </button>
+            <button type="button" class="filter-btn" data-filter="yazilim" aria-pressed="false">
+              Yazılım <span class="count-pill" id="countYazilim">2</span>
+            </button>
+          </div>
+        </div>
+
+        <p class="sr-only" id="filterStatus" aria-live="polite"></p>
+
+        <div class="projects-grid" id="projectsGrid">
+          <!-- Proje 1: Akıllı Sulama Sistemi -->
+          <article class="project-card" data-category="donanim" data-project-id="sulama">
+            <div class="project-media">
+              <img
+                src="assets/project-sulama.svg"
+                alt="Akıllı sulama sistemi şematik görseli: nem sensörü, Arduino ve su pompası bağlantısı"
+                width="640"
+                height="360"
+                loading="lazy"
+              />
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="cat-badge cat-donanim">Donanım &amp; Arduino</span>
+                <span class="project-index">01</span>
+              </div>
+              <h3 class="project-title">Akıllı Sulama Sistemi</h3>
+              <p class="project-desc">
+                Toprak nemini takip ederek belirlenen eşik değerinin altında sulamayı otomatik başlatan
+                Arduino tabanlı kontrol projesi.
+              </p>
+              <div class="project-footer">
+                <ul class="mini-tags">
+                  <li>Arduino IDE</li>
+                  <li>Sensör</li>
+                </ul>
+                <button type="button" class="text-btn open-modal-btn" data-project-id="sulama">
+                  Detaylar <span aria-hidden="true">→</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Proje 2: Arduino ile Müzik Aleti -->
+          <article class="project-card" data-category="donanim" data-project-id="muzik">
+            <div class="project-media">
+              <img
+                src="assets/project-muzik.svg"
+                alt="Arduino ile müzik aleti şematik görseli: ses dalgaları, buzzer ve nota tuşları"
+                width="640"
+                height="360"
+                loading="lazy"
+              />
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="cat-badge cat-donanim">Donanım &amp; Arduino</span>
+                <span class="project-index">02</span>
+              </div>
+              <h3 class="project-title">Arduino ile Müzik Aleti</h3>
+              <p class="project-desc">
+                Farklı giriş sinyallerini nota frekanslarına çevirerek ses üreten etkileşimli
+                elektronik müzik aleti denemesi.
+              </p>
+              <div class="project-footer">
+                <ul class="mini-tags">
+                  <li>Arduino IDE</li>
+                  <li>Frekans / Ses</li>
+                </ul>
+                <button type="button" class="text-btn open-modal-btn" data-project-id="muzik">
+                  Detaylar <span aria-hidden="true">→</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Proje 3: Sinema Kiosk Sistemi -->
+          <article class="project-card" data-category="yazilim" data-project-id="kiosk">
+            <div class="project-media">
+              <img
+                src="assets/project-kiosk.svg"
+                alt="Sinema kiosk sistemi arayüz şeması: perde, koltuk seçimi ve bilet onay ekranı"
+                width="640"
+                height="360"
+                loading="lazy"
+              />
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="cat-badge cat-yazilim">Yazılım &amp; Otomasyon</span>
+                <span class="project-index">03</span>
+              </div>
+              <h3 class="project-title">Sinema Kiosk Sistemi</h3>
+              <p class="project-desc">
+                Film, seans ve koltuk seçimi adımlarını tek bir kiosk ekranında sade biçimde
+                yönetmeye odaklanan otomasyon uygulaması.
+              </p>
+              <div class="project-footer">
+                <ul class="mini-tags">
+                  <li>C#</li>
+                  <li>Arayüz Akışı</li>
+                </ul>
+                <button type="button" class="text-btn open-modal-btn" data-project-id="kiosk">
+                  Detaylar <span aria-hidden="true">→</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Proje 4: Hastane Otomasyon Sistemleri -->
+          <article class="project-card" data-category="yazilim" data-project-id="hastane">
+            <div class="project-media">
+              <img
+                src="assets/project-hastane.svg"
+                alt="Hastane otomasyon sistemi arayüz şeması: kayıt paneli ve hasta takip listesi"
+                width="640"
+                height="360"
+                loading="lazy"
+              />
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="cat-badge cat-yazilim">Yazılım &amp; Otomasyon</span>
+                <span class="project-index">04</span>
+              </div>
+              <h3 class="project-title">Hastane Otomasyon Sistemleri</h3>
+              <p class="project-desc">
+                Kayıt, randevu ve bilgi takibi süreçlerini düzenli bir arayüzde toplamaya yönelik
+                çeşitli otomasyon çalışmaları.
+              </p>
+              <div class="project-footer">
+                <ul class="mini-tags">
+                  <li>C#</li>
+                  <li>Kayıt Yönetimi</li>
+                </ul>
+                <button type="button" class="text-btn open-modal-btn" data-project-id="hastane">
+                  Detaylar <span aria-hidden="true">→</span>
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Özgün Etkileşimli Bölüm: Mini Proje Laboratuvarı -->
+    <section class="section section-alt" id="laboratuvar" aria-labelledby="labBaslik">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">04 / Mini Laboratuvar</span>
+          <h2 id="labBaslik" class="section-title">Projelerimin çalışma mantığını dene</h2>
+          <p class="section-subtitle">
+            Akıllı sulama ve Arduino müzik aleti projelerimin temel mantığını tarayıcı üzerinde çalışan iki küçük
+            simülasyonla gösterebilmek için hazırladım.
+          </p>
+        </div>
+
+        <div class="lab-shell">
+          <div class="lab-tabs" role="tablist" aria-label="Mini simülasyon seçimi">
+            <button
+              type="button"
+              class="lab-tab is-active"
+              role="tab"
+              id="tabSulama"
+              aria-selected="true"
+              aria-controls="panelSulama"
+              data-tab="sulama"
+            >
+              Akıllı Sulama Sensörü
+            </button>
+            <button
+              type="button"
+              class="lab-tab"
+              role="tab"
+              id="tabMuzik"
+              aria-selected="false"
+              aria-controls="panelMuzik"
+              data-tab="muzik"
+            >
+              Arduino Nota Pad
+            </button>
+          </div>
+
+          <!-- Panel 1: Toprak Nem Simülatörü -->
+          <div class="lab-panel is-active" id="panelSulama" role="tabpanel" aria-labelledby="tabSulama">
+            <div class="lab-grid">
+              <div class="lab-control">
+                <label for="moistureRange" class="lab-label">
+                  Toprak Nem Seviyesi: <strong id="moistureValue">%32</strong>
+                </label>
+                <input
+                  type="range"
+                  id="moistureRange"
+                  class="range-input"
+                  min="0"
+                  max="100"
+                  value="32"
+                />
+                <div class="range-scale" aria-hidden="true">
+                  <span>%0 (Kuru)</span>
+                  <span>%40 Eşik</span>
+                  <span>%100 (Islak)</span>
+                </div>
+
+                <div class="moisture-meter" aria-hidden="true">
+                  <div class="moisture-fill" id="moistureFill"></div>
+                </div>
+
+                <div class="pump-status" id="pumpStatus" role="status" aria-live="polite">
+                  <span class="pump-dot"></span>
+                  <div>
+                    <strong id="pumpTitle">Pompa AÇIK</strong>
+                    <p id="pumpText">Toprak kuru (eşik %40 altında). Sulama başlatıldı.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="lab-code-box">
+                <p class="lab-code-title">Temel Kontrol Mantığı (Arduino örneği)</p>
+                <pre class="mini-code"><code><span class="code-line" id="lineRead">int nem = map(analogRead(A0), 1023, 0, 0, 100);</span>
+<span class="code-line" id="lineDry">if (nem &lt; 40) { digitalWrite(POMPA, HIGH); }</span>
+<span class="code-line" id="lineMid">else if (nem &lt; 70) { /* İzle, bekle */ }</span>
+<span class="code-line" id="lineWet">else { digitalWrite(POMPA, LOW); }</span></code></pre>
+              </div>
+            </div>
+          </div>
+
+          <!-- Panel 2: Web Audio Nota Pad -->
+          <div class="lab-panel" id="panelMuzik" role="tabpanel" aria-labelledby="tabMuzik" hidden>
+            <div class="lab-grid">
+              <div class="lab-control">
+                <p class="lab-label">Bir tuşa basarak notayı ve frekansını dene:</p>
+                <div class="note-pad" role="group" aria-label="Nota tuşları">
+                  <button type="button" class="note-btn" data-note="DO" data-freq="261.63">
+                    <span>DO</span><small>262 Hz</small>
+                  </button>
+                  <button type="button" class="note-btn" data-note="RE" data-freq="293.66">
+                    <span>RE</span><small>294 Hz</small>
+                  </button>
+                  <button type="button" class="note-btn" data-note="Mİ" data-freq="329.63">
+                    <span>Mİ</span><small>330 Hz</small>
+                  </button>
+                  <button type="button" class="note-btn" data-note="FA" data-freq="349.23">
+                    <span>FA</span><small>349 Hz</small>
+                  </button>
+                  <button type="button" class="note-btn" data-note="SOL" data-freq="392.00">
+                    <span>SOL</span><small>392 Hz</small>
+                  </button>
+                </div>
+                <p class="note-readout" id="noteReadout" aria-live="polite">
+                  Ses üretmek için bir notaya tıkla (tarayıcının yerleşik Web Audio API özelliği kullanılır).
+                </p>
+              </div>
+
+              <div class="lab-code-box">
+                <p class="lab-code-title">Buzzer Frekans Çıkışı (Arduino örneği)</p>
+                <pre class="mini-code"><code><span class="code-line is-highlighted" id="noteCodeLine">tone(BUZZER_PIN, 262, 250); // DO notası</span></code></pre>
+                <p class="lab-code-hint">
+                  Harici ses dosyası kullanılmadan doğrudan <code>AudioContext</code> ile üretilir.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- İletişim Bölümü -->
+    <section class="section" id="iletisim" aria-labelledby="iletisimBaslik">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">05 / İletişim</span>
+          <h2 id="iletisimBaslik" class="section-title">Benimle iletişime geç</h2>
+          <p class="section-subtitle">
+            Proje iş birlikleri, geri bildirimler veya merhaba demek için bana e-posta yoluyla ulaşabilirsin.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <aside class="contact-info">
+            <div class="contact-card">
+              <span class="contact-label">E-posta Adresi</span>
+              <a href="mailto:297eren@gmail.com" class="contact-email">297eren@gmail.com</a>
+              <div class="contact-actions">
+                <button type="button" class="btn btn-secondary" id="copyEmailBtn">
+                  E-postayı Kopyala
+                </button>
+                <a href="mailto:297eren@gmail.com" class="btn btn-ghost">Mail Uygulaması</a>
+              </div>
+            </div>
+
+            <div class="contact-note">
+              <p>
+                <strong>Gizlilik notu:</strong> Bu site herkese açık olarak yayınlandığı için yalnızca e-posta
+                adresim paylaşılmaktadır.
+              </p>
+            </div>
+          </aside>
+
+          <!-- İstemci tarafında doğrulamalı iletişim formu -->
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="form-group">
+              <label for="senderName">Ad Soyad</label>
+              <input
+                type="text"
+                id="senderName"
+                name="name"
+                placeholder="Örn. Ayşe Yılmaz"
+                autocomplete="name"
+                required
+              />
+              <small class="form-error" id="nameError"></small>
+            </div>
+
+            <div class="form-group">
+              <label for="senderEmail">E-posta</label>
+              <input
+                type="email"
+                id="senderEmail"
+                name="email"
+                placeholder="ornek@mail.com"
+                autocomplete="email"
+                required
+              />
+              <small class="form-error" id="emailError"></small>
+            </div>
+
+            <div class="form-group">
+              <label for="senderMessage">Mesajın</label>
+              <textarea
+                id="senderMessage"
+                name="message"
+                rows="4"
+                placeholder="Kısaca mesajını yazabilirsin..."
+                required
+              ></textarea>
+              <small class="form-error" id="messageError"></small>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">Mesaj Taslağı Oluştur</button>
+            <div class="form-feedback" id="formFeedback" role="status" aria-live="polite" hidden></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Alt Bilgi (Footer) -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>
+        © <span id="currentYear">2026</span> <strong>Ömer Eren Küçüktop</strong> · Öğrenci No: 260501006
+      </p>
+      <a href="#ust" class="back-to-top">Yukarı çık ↑</a>
+    </div>
+  </footer>
+
+  <!-- Proje Detay Modalı -->
+  <div class="modal-backdrop" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" id="modalCloseBtn" aria-label="Pencereyi kapat">×</button>
+
+      <div class="modal-media">
+        <img id="modalImage" src="assets/project-sulama.svg" alt="" width="640" height="360" />
+      </div>
+
+      <div class="modal-content">
+        <span class="cat-badge" id="modalCategory">Kategori</span>
+        <h3 id="modalTitle" class="modal-title">Proje Başlığı</h3>
+        <p id="modalDescription" class="modal-desc"></p>
+
+        <div class="modal-section">
+          <h4>Proje Kapsamı &amp; Öğrendiklerim</h4>
+          <ul id="modalHighlights" class="modal-list"></ul>
+        </div>
+
+        <div class="modal-section">
+          <h4>Kullanılan Araçlar</h4>
+          <ul id="modalTech" class="tag-list"></ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Kopyalama / Bilgi Bildirimi (Toast) -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
